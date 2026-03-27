@@ -3,7 +3,7 @@ const int ledD3 = 3;
 const int ledD5 = 5;
 const int ledD6 = 6;
 
-// true = weinig licht
+
 bool weinigLicht(int waarde) {
   return waarde < 500;
 }
